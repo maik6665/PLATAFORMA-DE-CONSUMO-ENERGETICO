@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro | ADER</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="register-body">
+    <header>
+        <div class="container">
+            <h1 class="logo">ADER</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="register.html" class="active">Registro</a></li>
+                    <li><a href="dashboard.html">Zona ADER</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="register-section">
+        <div class="register-container">
+            <h2>Crear una cuenta</h2>
+            <p>Regístrate para comenzar a monitorear tu consumo energético doméstico.</p>
+
+            <form action="php/register.php" method="POST" class="register-form">
+                <div class="input-group">
+                    <label>Nombre completo</label>
+                    <input type="text" name="nombre" required>
+                </div>
+                <div class="input-group">
+                    <label>Correo electrónico</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="input-group">
+                    <label>Contraseña</label>
+                    <input type="password" name="password" required>
+                </div>
+                <button type="submit" class="btn">Registrarme</button>
+            </form>
+
+            <p class="login-link">¿Ya tienes cuenta? <a href="dashboard.html">Accede a tu Zona ADER</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 ADER | Universidad Salesiana de Bolivia</p>
+    </footer>
+</body>
+</html>
